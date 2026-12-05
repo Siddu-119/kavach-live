@@ -66,6 +66,60 @@ KavachLive provides a calm, high-contrast **Guardian Mode** dashboard where a us
 
 ---
 
+## Screenshots & Demo Preview
+
+All screenshots below were captured from the live deployed KavachLive application (see [`docs/SCREENSHOT_INDEX.md`](docs/SCREENSHOT_INDEX.md) for the full documentation index).
+
+### Guardian Mode Homepage
+
+![KavachLive Guardian Mode Homepage](docs/screenshots/homepage.png)
+
+*Guardian Mode dashboard showing the brand header, `Secure Server Proxy Connected` status, Helpline `1930` quick action, multi-modal input tabs, and the primary **`CHECK IF THIS IS A SCAM`** action button.*
+
+### Digital Arrest & Scam Detection
+
+![KavachLive Digital Arrest Scam Detection](docs/screenshots/digital-arrest-detection.png)
+
+*Critical scam verdict (`CRITICAL SCAM ALERT`, `100/100` risk score) with the **`STOP — HANG UP NOW`** emergency intervention banner, Read Aloud / Family SOS actions, and detected psychological manipulation tactics with exact evidence quotes.*
+
+### Legitimate Bank Alert Verification
+
+![KavachLive Legitimate Bank Alert Analysis](docs/screenshots/safe-bank-alert.png)
+
+*Balanced classification of a standard HDFC Bank transaction SMS as **`LIKELY SAFE ALERT`** (`0/100` risk score) with **`No Manipulation Tricks Found`** and calm Reality Check guidance.*
+
+### Multimodal Fake Police Notice Screenshot Analysis
+
+![KavachLive Fake Police Notice Screenshot Analysis](docs/screenshots/screenshot-scam-analysis.png)
+
+*Live Google Gemini multimodal analysis of an uploaded fake Mumbai Cyber Crime notice image (`100% Risk`), extracting verbatim evidence across Fake Authority, Arrest Threats, Isolation Demands, and Extortion & Financial Coercion.*
+
+### Family SOS WhatsApp Confirmation Gate
+
+![KavachLive Family SOS WhatsApp Confirmation Modal](docs/screenshots/family-sos.png)
+
+*Human-in-the-loop **Confirm Family SOS WhatsApp Alert** modal displaying the generated emergency alert message and requiring explicit confirmation before opening WhatsApp.*
+
+### Demo Scenarios & Official Cyber Crime Help
+
+![KavachLive Demo Scenarios and Official Help](docs/screenshots/demo-scenarios.png)
+
+*Zero-key Demo Mode cards (two Critical Threat demos and one Safe Alert demo) alongside Official Government Cyber Crime Help (`1930` helpline and `https://cybercrime.gov.in`).*
+
+### Mobile-First Responsive Layout (`390×844`)
+
+![KavachLive Mobile Responsive Layout](docs/screenshots/mobile-responsive.png)
+
+*Elderly-friendly `390×844` mobile layout with stacked controls, accessible `18px+` typography, and zero horizontal overflow.*
+
+### Backend Proxy Health Endpoint
+
+![KavachLive Backend Health Endpoint](docs/screenshots/backend-health.png)
+
+*Live `GET /api/health` response confirming `proxyConfigured: true` and `model: "gemini-3.5-flash-lite"` without exposing any server-side API key.*
+
+---
+
 ## 5. Technology Stack
 
 - **Frontend**: React 18, Vite 6, JavaScript (JSX)
