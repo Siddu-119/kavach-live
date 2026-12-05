@@ -3,15 +3,15 @@
 > AI-powered psychological scam detection, emergency panic interruption, and family reconnection designed for elderly Indian citizens and non-technical users.
 
 <p align="center">
-  <a href="https://kavach-live-31c2.onrender.com/">🚀 <strong>Live Demo</strong></a>
+  <a href="https://kavach-live-31c2.onrender.com/"> <strong>Live Demo</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/Siddu-119/kavach-live">💻 <strong>GitHub Repository</strong></a>
+  <a href="https://github.com/Siddu-119/kavach-live"><strong>GitHub Repository</strong></a>
   &nbsp;•&nbsp;
-  <a href="docs/SCREENSHOT_INDEX.md">📸 <strong>Screenshots</strong></a>
+  <a href="docs/SCREENSHOT_INDEX.md"><strong>Screenshots</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://kavach-live-31c2.onrender.com/api/health">❤️ <strong>Backend Health</strong></a>
+  <a href="https://kavach-live-31c2.onrender.com/api/health"><strong>Backend Health</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://cybercrime.gov.in/">🛡️ <strong>Indian Cyber Crime Portal</strong></a>
+  <a href="https://cybercrime.gov.in/"><strong>Indian Cyber Crime Portal</strong></a>
 </p>
 
 ---
